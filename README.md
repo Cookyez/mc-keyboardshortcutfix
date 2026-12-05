@@ -22,6 +22,7 @@ AZERTY, `Ctrl+A` does nothing and `Ctrl+Q` selects all; same for copy/paste/cut/
 ## Available on
 
 - [Curseforge](https://www.curseforge.com/minecraft/mc-mods/keyboard-shortcut-fix)
+- [Modrinth](https://modrinth.com/mod/keyboard-shortcut-fix)
 
 ## License
 
