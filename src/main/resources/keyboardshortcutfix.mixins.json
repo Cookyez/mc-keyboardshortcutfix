@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.cookyes.keyboardshortcutfix.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [],
+  "client": [
+    "KeyEventMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
