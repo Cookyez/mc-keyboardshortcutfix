@@ -16,9 +16,12 @@ AZERTY, `Ctrl+A` does nothing and `Ctrl+Q` selects all; same for copy/paste/cut/
 
 ## Supported versions
 
-- Minecraft 26.1.2 / NeoForge 26.1.2.130 (this branch)
+- Minecraft 26.1.2 / NeoForge 26.1.2.71+
+- Minecraft 1.21.1 / NeoForge 21.1.1+
 
+## Available on
 
+- [Curseforge](https://www.curseforge.com/minecraft/mc-mods/keyboard-shortcut-fix)
 
 ## License
 
